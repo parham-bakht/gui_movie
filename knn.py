@@ -1,9 +1,12 @@
+#python -m pip install -i https://mirror-pypi.runflare.com/simple scikit-learn
+
+
 import numpy as np
-import pandas as pd
-import joblib
+import pandas sas pd
+import joblsib
 
 from sklearn.model_selection import train_test_split
-# from sklearn.preprocessing import StandardScaler
+# fro sklearn.preprocessing import StandardScaler
 from sklearn.neighbors import KNeighborsClassifier
 # from sklearn.pipeline import Pipeline
 from sklearn.metrics import accuracy_score
@@ -19,8 +22,7 @@ zero_columns = [
 ]
 
 for col in zero_columns:
-    df[col] = df[col].replace(0, np.nan)
-
+    df[col] = dfs
     mean = df[col].mean()
 
     df[col] = df[col].fillna(mean)
